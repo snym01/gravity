@@ -1,16 +1,37 @@
-# React + Vite
+# Gravity
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Responsive landing page for an AI-powered customer support platform, built with React, Vite and Tailwind CSS.
 
-Currently, two official plugins are available:
+**Live demo:** https://gravity-sigma-two.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![Gravity hero section](screenshots/hero.png)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Fully responsive layout, checked on phone, tablet and desktop widths
+- Page split into reusable components (Navbar, Hero, Logostrip, FeatureSection, CTA, Footer)
+- A single `FeatureSection` component reused three times, driven by props
 
-## Expanding the ESLint configuration
+## Tech stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- Tailwind CSS
+
+## Run locally
+
+```bash
+git clone https://github.com/snym01/gravity.git
+cd gravity
+npm install
+npm run dev
+```
+
+## What I learned
+
+## What I learned
+
+- Tailwind is mobile-first: unprefixed classes apply to every screen size, and prefixes like `md:` and `lg:` add changes at wider widths. I fixed a navbar that overflowed at tablet width by moving large-screen spacing from `md:` to `lg:`.
+- `background-size: cover` crops the image to fill its box, so on narrow screens I used `background-position` to keep the robot visible.
+- Reusing one `FeatureSection` component with props and `.map()` replaced three copies of the same markup.
+- Moving from a local dev server to a live site: a production build with Vite, GitHub for version control, and automatic deploys on Vercel.
