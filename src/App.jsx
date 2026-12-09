@@ -4,7 +4,7 @@ import Logostrip from "./components/Logostrip";
 import FeatureSection from "./components/FeatureSection";
 import CTA from "./components/CTA";
 import Footer from "./components/Footer";
-import herobg from "./assets/robo.jpg";
+import herobg from "./assets/herobg.png";
 
 function App() {
   return (
