@@ -31,41 +31,41 @@ function App() {
           { value: "89%", label: "Resolution" },
         ]}
       >
-        <div className="p-8 h-[590px]">
-          <div className="grid grid-cols-3 gap-6 mb-8">
-            <div className="bg-gray-100 rounded-xl p-6">
-              <h3 className="text-gray-500 text-sm">Open Tickets</h3>
-              <p className="text-3xl font-bold mt-2">248</p>
+        <div className="p-4 md:p-8 md:h-[590px]">
+          <div className="grid grid-cols-3 gap-3 md:gap-6 mb-8">
+            <div className="bg-gray-100 rounded-xl p-3 md:p-6">
+              <h3 className="text-gray-500 text-xs md:text-sm text-sm">Open Tickets</h3>
+              <p className="text-2xl md:text-3xl font-bold mt-2">248</p>
             </div>
 
-            <div className="bg-gray-100 rounded-xl p-6">
-              <h3 className="text-gray-500 text-sm">Resolved Today</h3>
-              <p className="text-3xl font-bold mt-2">192</p>
+            <div className="bg-gray-100 rounded-xl p-3 md:p-6">
+              <h3 className="text-gray-500 text-xs md:text-sm text-sm">Resolved Today</h3>
+              <p className="text-2xl md:text-3xl font-bold mt-2">192</p>
             </div>
 
-            <div className="bg-gray-100 rounded-xl p-6">
-              <h3 className="text-gray-500 text-sm">Response Time</h3>
-              <p className="text-3xl font-bold mt-2">2.4s</p>
+            <div className="bg-gray-100 rounded-xl p-3 md:p-6">
+              <h3 className="text-gray-500 text-xs md:text-sm text-sm">Response Time</h3>
+              <p className="text-2xl md:text-3xl font-bold mt-2">2.4s</p>
             </div>
           </div>
 
-          <div className="bg-gray-100 rounded-xl p-6">
+          <div className="bg-gray-100 rounded-xl p-3 md:p-6">
             <h3 className="font-semibold mb-4">Recent Conversations</h3>
 
             <div className="space-y-3">
-              <div className="flex justify-between bg-white p-4 rounded-lg">
+              <div className="flex justify-between gap-3 bg-white p-3 md:p-4 rounded-lg text-sm md:text-base text-left">
                 <span>Order Issue #1284</span>
-                <span className="text-green-600">Resolved</span>
+                <span className="text-green-600 whitespace-nowrap">Resolved</span>
               </div>
 
-              <div className="flex justify-between bg-white p-4 rounded-lg">
+              <div className="flex justify-between gap-3 bg-white p-3 md:p-4 rounded-lg text-sm md:text-base text-left">
                 <span>Payment Failed #1285</span>
-                <span className="text-yellow-600">Pending</span>
+                <span className="text-yellow-600 whitespace-nowrap">Pending</span>
               </div>
 
-              <div className="flex justify-between bg-white p-4 rounded-lg">
+              <div className="flex justify-between gap-3 bg-white p-3 md:p-4 rounded-lg text-sm md:text-base text-left">
                 <span>Refund Request #1286</span>
-                <span className="text-green-600">Resolved</span>
+                <span className="text-green-600 whitespace-nowrap">Resolved</span>
               </div>
             </div>
           </div>
@@ -81,9 +81,9 @@ function App() {
           { value: "2.4s", label: "Avg Response Time" },
         ]}
       >
-        <div className="p-8 h-[590px]">
+        <div className="p-4 md:p-8 md:h-[590px]">
           <div className="grid grid-cols-2 gap-6">
-            <div className="bg-gray-100 rounded-xl p-6 h-[250px]">
+            <div className="bg-gray-100 rounded-xl p-3 md:p-6 min-h-[250px]">
               <h3 className="font-semibold mb-4">Suggested Reply</h3>
               <p className="text-gray-600">
                 Hi Sarah, I can see your order was delayed. We've expedited
@@ -91,7 +91,7 @@ function App() {
               </p>
             </div>
 
-            <div className="bg-gray-100 rounded-xl p-6 h-[250px]">
+            <div className="bg-gray-100 rounded-xl p-3 md:p-6 min-h-[250px]">
               <h3 className="font-semibold mb-4">AI Confidence</h3>
               <div className="h-4 bg-gray-300 rounded-full mt-10">
                 <div className="h-4 w-[97%] bg-black rounded-full"></div>
@@ -111,7 +111,7 @@ function App() {
           { value: "34%", label: "Efficiency Gain" },
         ]}
       >
-        <div className="p-8 h-[590px]">
+        <div className="p-4 md:p-8 md:h-[590px]">
           <div className="space-y-8">
             <div>
               <div className="flex justify-between mb-2">

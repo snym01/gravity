@@ -1,6 +1,6 @@
 function Logostrip() {
   return (
-    <div className="text-center py-24">
+    <div id="customers" className="text-center py-24">
       <h1 className="text-lg uppercase tracking-widest text-gray-500 mb-20">
         Trusted By Teams Worldwide
       </h1>
