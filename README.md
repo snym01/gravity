@@ -11,6 +11,8 @@ Responsive landing page for an AI-powered customer support platform, built with 
 - Fully responsive layout, checked on phone, tablet and desktop widths
 - Page split into reusable components (Navbar, Hero, Logostrip, FeatureSection, CTA, Footer)
 - A single `FeatureSection` component reused three times, driven by props
+- Smooth-scrolling navigation to page sections
+- Dark theme with a cyan and blue accent
 
 ## Tech stack
 
