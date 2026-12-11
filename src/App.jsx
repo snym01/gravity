@@ -8,7 +8,13 @@ import herobg from "./assets/herobg.png";
 
 function App() {
   return (
-    <>
+    <div
+  className="bg-slate-950 text-white"
+  style={{
+    backgroundImage:
+      "radial-gradient(ellipse at 15% 20%, rgba(34,211,238,0.12), transparent 40%), radial-gradient(ellipse at 85% 55%, rgba(139,92,246,0.14), transparent 45%)",
+  }}
+>
       <div
         className="min-h-screen"
         style={{
@@ -34,39 +40,39 @@ function App() {
       >
         <div className="p-4 md:p-8 md:h-[590px]">
           <div className="grid grid-cols-3 gap-3 md:gap-6 mb-8">
-            <div className="bg-gray-100 rounded-xl p-3 md:p-6">
-              <h3 className="text-gray-500 text-xs md:text-sm text-sm">Open Tickets</h3>
+            <div className="bg-slate-800/60 border border-white/10 rounded-xl p-3 md:p-6">
+              <h3 className="text-slate-400 text-xs md:text-sm text-sm">Open Tickets</h3>
               <p className="text-2xl md:text-3xl font-bold mt-2">248</p>
             </div>
 
-            <div className="bg-gray-100 rounded-xl p-3 md:p-6">
-              <h3 className="text-gray-500 text-xs md:text-sm text-sm">Resolved Today</h3>
+            <div className="bg-slate-800/60 border border-white/10 rounded-xl p-3 md:p-6">
+              <h3 className="text-slate-400 text-xs md:text-sm text-sm">Resolved Today</h3>
               <p className="text-2xl md:text-3xl font-bold mt-2">192</p>
             </div>
 
-            <div className="bg-gray-100 rounded-xl p-3 md:p-6">
-              <h3 className="text-gray-500 text-xs md:text-sm text-sm">Response Time</h3>
+            <div className="bg-slate-800/60 border border-white/10 rounded-xl p-3 md:p-6">
+              <h3 className="text-slate-400 text-xs md:text-sm text-sm">Response Time</h3>
               <p className="text-2xl md:text-3xl font-bold mt-2">2.4s</p>
             </div>
           </div>
 
-          <div className="bg-gray-100 rounded-xl p-3 md:p-6">
+          <div className="bg-slate-800/60 border border-white/10 rounded-xl p-3 md:p-6">
             <h3 className="font-semibold mb-4">Recent Conversations</h3>
 
             <div className="space-y-3">
-              <div className="flex justify-between gap-3 bg-white p-3 md:p-4 rounded-lg text-sm md:text-base text-left">
+              <div className="flex justify-between gap-3 bg-slate-900 p-3 md:p-4 rounded-lg text-sm md:text-base text-left">
                 <span>Order Issue #1284</span>
-                <span className="text-green-600 whitespace-nowrap">Resolved</span>
+                <span className="text-emerald-400 whitespace-nowrap">Resolved</span>
               </div>
 
-              <div className="flex justify-between gap-3 bg-white p-3 md:p-4 rounded-lg text-sm md:text-base text-left">
+              <div className="flex justify-between gap-3 bg-slate-900 p-3 md:p-4 rounded-lg text-sm md:text-base text-left">
                 <span>Payment Failed #1285</span>
-                <span className="text-yellow-600 whitespace-nowrap">Pending</span>
+                <span className="text-amber-400 whitespace-nowrap">Pending</span>
               </div>
 
-              <div className="flex justify-between gap-3 bg-white p-3 md:p-4 rounded-lg text-sm md:text-base text-left">
+              <div className="flex justify-between gap-3 bg-slate-900 p-3 md:p-4 rounded-lg text-sm md:text-base text-left">
                 <span>Refund Request #1286</span>
-                <span className="text-green-600 whitespace-nowrap">Resolved</span>
+                <span className="text-emerald-400 whitespace-nowrap">Resolved</span>
               </div>
             </div>
           </div>
@@ -84,18 +90,18 @@ function App() {
       >
         <div className="p-4 md:p-8 md:h-[590px]">
           <div className="grid grid-cols-2 gap-6">
-            <div className="bg-gray-100 rounded-xl p-3 md:p-6 min-h-[250px]">
+            <div className="bg-slate-800/60 border border-white/10 rounded-xl p-3 md:p-6 min-h-[250px]">
               <h3 className="font-semibold mb-4">Suggested Reply</h3>
-              <p className="text-gray-600">
+              <p className="text-slate-300">
                 Hi Sarah, I can see your order was delayed. We've expedited
                 shipping and your package should arrive within 24 hours...
               </p>
             </div>
 
-            <div className="bg-gray-100 rounded-xl p-3 md:p-6 min-h-[250px]">
+            <div className="bg-slate-800/60 border border-white/10 rounded-xl p-3 md:p-6 min-h-[250px]">
               <h3 className="font-semibold mb-4">AI Confidence</h3>
-              <div className="h-4 bg-gray-300 rounded-full mt-10">
-                <div className="h-4 w-[97%] bg-black rounded-full"></div>
+              <div className="h-4 bg-slate-700 rounded-full mt-10">
+                <div className="h-4 w-[97%] bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full"></div>
               </div>
               <p className="mt-3 font-semibold">97%</p>
             </div>
@@ -120,8 +126,8 @@ function App() {
                 <span>92%</span>
               </div>
 
-              <div className="h-4 bg-gray-300 rounded-full">
-                <div className="h-4 w-[92%] bg-black rounded-full"></div>
+              <div className="h-4 bg-slate-700 rounded-full">
+                <div className="h-4 w-[92%] bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full"></div>
               </div>
             </div>
 
@@ -131,8 +137,8 @@ function App() {
                 <span>89%</span>
               </div>
 
-              <div className="h-4 bg-gray-300 rounded-full">
-                <div className="h-4 w-[89%] bg-black rounded-full"></div>
+              <div className="h-4 bg-slate-700 rounded-full">
+                <div className="h-4 w-[89%] bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full"></div>
               </div>
             </div>
 
@@ -142,8 +148,8 @@ function App() {
                 <span>95%</span>
               </div>
 
-              <div className="h-4 bg-gray-300 rounded-full">
-                <div className="h-4 w-[95%] bg-black rounded-full"></div>
+              <div className="h-4 bg-slate-700 rounded-full">
+                <div className="h-4 w-[95%] bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full"></div>
               </div>
             </div>
           </div>
@@ -151,7 +157,7 @@ function App() {
       </FeatureSection>
       <CTA />
       <Footer />
-    </>
+    </div>
   );
 }
 export default App;

@@ -31,7 +31,7 @@ function Navbar() {
             Sign in
           </div>
 
-          <button className="bg-white px-5 py-2 rounded-full hover:bg-gray-200 transition">
+          <button className="bg-gradient-to-r from-cyan-400 to-blue-500 text-slate-950 px-5 py-2 rounded-full hover:opacity-90 transition">
             Learn more
           </button>
         </div>

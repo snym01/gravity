@@ -9,7 +9,7 @@ function Hero() {
         Built for modern teams.
       </h2>
 
-      <button className="mt-16 bg-white px-8 py-4 rounded-full hover:bg-gray-200 transition font-medium">
+      <button className="mt-16 bg-gradient-to-r from-cyan-400 to-blue-500 text-slate-950 px-8 py-4 rounded-full hover:opacity-90 transition font-medium">
         Learn More
       </button>
     </div>

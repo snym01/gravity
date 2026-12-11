@@ -1,6 +1,6 @@
 function Footer() {
   return (
-    <div id="company" className="bg-gray-900 text-white py-20">
+    <div id="company" className="bg-black border-t border-white/10 text-white py-20">
       <div className="flex flex-col md:flex-row justify-between items-center max-w-6xl mx-auto px-6 md:px-8">
         <div className="text-center md:text-left ">
           <h1 className="text-3xl font-bold">GRAVITY</h1>
