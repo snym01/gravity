@@ -1,3 +1,8 @@
+const links = [
+  { label: "Product", href: "#product" },
+  { label: "Customers", href: "#customers" },
+  { label: "Company", href: "#company" },
+];
 function Navbar() {
   return (
     <div className="flex items-center px-6 md:px-12 lg:px-32 py-6">
@@ -10,18 +15,15 @@ function Navbar() {
           className="hidden lg:flex gap-8 text-gray-200 font-semibold"
           style={{ textShadow: "0 1px 3px rgba(0,0,0,0.8)" }}
         >
-          <div className="hover:text-white cursor-pointer transition">
-            Product
-          </div>
-          <div className="hover:text-white cursor-pointer transition">
-            Industries
-          </div>
-          <a href="#customers" className="hover:text-white cursor-pointer transition">
-            Customers
-          </a>
-          <div className="hover:text-white cursor-pointer transition">
-            Company
-          </div>
+          {links.map((link) => (
+            <a
+              key={link.href}
+              href={link.href}
+              className="hover:text-white cursor-pointer transition"
+            >
+              {link.label}
+            </a>
+          ))}
         </div>
 
         <div className="flex items-center gap-6">

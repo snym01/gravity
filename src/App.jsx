@@ -23,6 +23,7 @@ function App() {
 
       <Logostrip />
       <FeatureSection
+        id="product"
         tag="Agent OS"
         headline="Build AI agents that resolve customer issues automatically."
         stats={[

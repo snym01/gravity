@@ -1,6 +1,6 @@
-function FeatureSection({ tag, headline, stats, children }) {
+function FeatureSection({ id, tag, headline, stats, children }) {
   return (
-    <div className="text-center mt-40 px-4 md:px-6">
+    <div id={id} className="text-center mt-40 px-4 md:px-6">
       <h1 className="text-sm uppercase tracking-widest text-gray-500 mb-4">
         {tag}
       </h1>
